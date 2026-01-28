@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=GPIO Controller 16 Cámaras
+Comment=Control de atenuación para 16 cámaras con MCP23017
+Exec=/home/thierry/raspberry-pi-gpio-controller/launch_gpio.py
+Icon=applications-electronics
+Terminal=false
+Categories=System;Utility;
+Keywords=gpio;raspberry;camera;attenuation;i2c;

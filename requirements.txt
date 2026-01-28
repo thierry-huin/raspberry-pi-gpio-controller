@@ -1,0 +1,6 @@
+# Para control GPIO directo (opto.py)
+RPi.GPIO>=0.7.1
+
+# Para control I2C con MCP23017 (opto_i2c.py)
+adafruit-circuitpython-mcp230xx>=2.5.0
+adafruit-blinka>=8.0.0

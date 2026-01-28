@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=GPIO Controller
+Comment=Control de Atenuación de Cámaras
+Exec=pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY /usr/bin/python3 /home/thierry/raspberry-pi-gpio-controller/src/gpio_controller.py
+Icon=preferences-system
+Path=/home/thierry/raspberry-pi-gpio-controller
+Terminal=false
+Categories=System;Settings;
+Keywords=GPIO;Raspberry;Pi;Camera;Attenuation;
+StartupNotify=true

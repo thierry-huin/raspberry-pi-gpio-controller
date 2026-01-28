@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Control de Cámaras
+Comment=Control de atenuación de 16 cámaras Sony vía I2C
+Exec=lxterminal --command="/home/thierry/run_gpio_controller.sh"
+Icon=video-display
+Terminal=false
+Categories=AudioVideo;
+StartupWMClass=gpio_controller
+X-KeepTerminal=false

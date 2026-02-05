@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=GPIO Controller (Página Única)
+Comment=Control de relés I2C - 16 Cámaras Sony en una página
+Exec=sudo python3 /home/thierry/raspberry-pi-gpio-controller/src/opto_i2c_single_page.py
+Icon=/usr/share/pixmaps/python.xpm
+Terminal=true
+Type=Application
+Categories=Utility;System;

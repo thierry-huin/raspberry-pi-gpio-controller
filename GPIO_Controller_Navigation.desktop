@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=GPIO Controller (Navegación)
+Comment=Control de relés I2C - 16 Cámaras Sony con navegación
+Exec=sudo python3 /home/thierry/raspberry-pi-gpio-controller/src/opto_i2c.py
+Icon=/usr/share/pixmaps/python.xpm
+Terminal=true
+Type=Application
+Categories=Utility;System;
